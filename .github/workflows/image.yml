@@ -1,8 +1,8 @@
 name: image
 
-# Rebuilds the scratch image of this fork. The weekly run picks up a patched
-# node:24-alpine; a new upstream release means rebasing this branch and
-# bumping UPSTREAM_VERSION.
+# Rebuilds the scratch image of this fork. The weekly run rescans it against
+# a fresh Grype database; Renovate bumps the pinned node:24-alpine digest. A
+# new upstream release means rebasing this branch and bumping UPSTREAM_VERSION.
 on:
   push:
     branches:
